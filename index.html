@@ -22,9 +22,7 @@
   --border:#e8e0d3;
 }
 
-*{
-  box-sizing:border-box;
-}
+*{box-sizing:border-box}
 
 body{
   margin:0;
@@ -33,9 +31,7 @@ body{
   color:var(--text);
 }
 
-button,input,textarea,select{
-  font-family:inherit;
-}
+button,input,textarea,select{font-family:inherit}
 
 .header{
   background:var(--navy);
@@ -141,6 +137,7 @@ button,input,textarea,select{
   width:100%;
   aspect-ratio:1/1;
   object-fit:cover;
+  background:#eee;
 }
 
 .product h3{
@@ -335,9 +332,7 @@ button,input,textarea,select{
   font-weight:900;
 }
 
-.color-option.selected .check-mark{
-  display:block;
-}
+.color-option.selected .check-mark{display:block}
 
 .color-hint{
   color:#888;
@@ -345,9 +340,7 @@ button,input,textarea,select{
   margin-top:8px;
 }
 
-.customer-field{
-  margin-bottom:12px;
-}
+.customer-field{margin-bottom:12px}
 
 .customer-field label{
   display:block;
@@ -420,9 +413,7 @@ button,input,textarea,select{
   cursor:pointer;
 }
 
-.submit-btn:active{
-  transform:scale(.99);
-}
+.submit-btn:active{transform:scale(.99)}
 
 .footer{
   background:var(--navy);
@@ -471,137 +462,139 @@ button,input,textarea,select{
 
 <main class="container">
 
-  <section class="intro">
-    <h1>دفا وأناقة في قطعة واحدة ❤️</h1>
-    <p>اختاري موديلاتك وألوانك واستمتعي بأقوى عروض الليجن الشتوي.</p>
-    <div class="size-badge">المقاس من 80 إلى 110 كيلو</div>
-  </section>
+<section class="intro">
+  <h1>دفا وأناقة في قطعة واحدة ❤️</h1>
+  <p>اختاري موديلاتك وألوانك واستمتعي بأقوى عروض الليجن الشتوي.</p>
+  <div class="size-badge">المقاس من 80 إلى 110 كيلو</div>
+</section>
 
-  <h2 class="section-title">الموديلات المتاحة</h2>
-  <p class="section-subtitle">اختاري من بين 3 موديلات مميزة</p>
+<h2 class="section-title">الموديلات المتاحة</h2>
+<p class="section-subtitle">اختاري من بين 3 موديلات مميزة</p>
 
-  <section class="products">
+<section class="products">
 
-    <div class="product">
-      <img
-        src="https://drive.google.com/thumbnail?id=1vQugfpgV-d-7J6qBoju1-r9672SMw6FB&sz=w1000"
-        alt="ليجن سادة"
-      >
-      <h3>سادة</h3>
+  <div class="product">
+    <img
+      src="https://drive.google.com/uc?export=view&id=1vQugfpgV-d-7J6qBoju1-r9672SMw6FB"
+      onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1vQugfpgV-d-7J6qBoju1-r9672SMw6FB&sz=w1000'"
+      alt="ليجن سادة"
+    >
+    <h3>سادة</h3>
+  </div>
+
+  <div class="product">
+    <img
+      src="https://drive.google.com/uc?export=view&id=1YuaJpxpe-ZCscvJ9z_pNKguZKcOCMBsQ"
+      onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1YuaJpxpe-ZCscvJ9z_pNKguZKcOCMBsQ&sz=w1000'"
+      alt="ليجن مضلع"
+    >
+    <h3>مضلع</h3>
+  </div>
+
+  <div class="product">
+    <img
+      src="https://drive.google.com/uc?export=view&id=1QMTpGw7mxF180nJLYxDJDZx4c5vvr5hl"
+      onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1QMTpGw7mxF180nJLYxDJDZx4c5vvr5hl&sz=w1000'"
+      alt="ليجن حفر ليزر"
+    >
+    <h3>حفر ليزر</h3>
+  </div>
+
+</section>
+
+<h2 class="section-title">عروض الأسعار 🔥</h2>
+<p class="section-subtitle">اختاري العرض المناسب ليكي</p>
+
+<section class="offers">
+
+  <div class="offer active" id="offer1" onclick="setQuantity(1)">
+    <strong>قطعة واحدة</strong>
+    <span>السعر</span>
+    <b>200 جنيه</b>
+  </div>
+
+  <div class="offer" id="offer2" onclick="setQuantity(2)">
+    <strong>قطعتين</strong>
+    <span>السعر</span>
+    <b>350 جنيه</b>
+  </div>
+
+  <div class="offer" id="offer3" onclick="setQuantity(3)">
+    <strong>3 قطع أو أكثر</strong>
+    <span>سعر القطعة</span>
+    <b>150 جنيه</b>
+  </div>
+
+</section>
+
+<section class="card">
+  <div class="quantity-box">
+    <div>
+      <strong>عدد القطع المطلوبة</strong><br>
+      <small>استخدمي + أو - لتحديد الكمية</small>
     </div>
 
-    <div class="product">
-      <img
-        src="https://drive.google.com/thumbnail?id=1YuaJpxpe-ZCscvJ9z_pNKguZKcOCMBsQ&sz=w1000"
-        alt="ليجن مضلع"
-      >
-      <h3>مضلع</h3>
+    <div class="quantity-controls">
+      <button type="button" onclick="changeQuantity(-1)">−</button>
+      <span class="quantity-number" id="quantity">1</span>
+      <button type="button" onclick="changeQuantity(1)">+</button>
+    </div>
+  </div>
+</section>
+
+<h2 class="section-title">اختاري موديل ولون كل قطعة 🎨</h2>
+<p class="section-subtitle">اضغطي على المربعات لاختيار اللون المطلوب</p>
+
+<section class="pieces" id="pieces"></section>
+
+<section class="card">
+  <h2 class="card-title">بيانات التوصيل 📦</h2>
+
+  <div class="customer-field">
+    <label for="customerName">الاسم بالكامل</label>
+    <input id="customerName" type="text" placeholder="اكتبي الاسم بالكامل">
+  </div>
+
+  <div class="customer-field">
+    <label for="phone">رقم الموبايل</label>
+    <input id="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx">
+  </div>
+
+  <div class="customer-field">
+    <label for="governorate">المحافظة</label>
+    <input id="governorate" type="text" placeholder="اكتبي المحافظة">
+  </div>
+
+  <div class="customer-field">
+    <label for="address">العنوان بالتفصيل</label>
+    <textarea id="address" placeholder="المنطقة والشارع ورقم العقار وأقرب علامة مميزة"></textarea>
+  </div>
+
+  <div class="customer-field">
+    <label for="notes">ملاحظات إضافية (اختياري)</label>
+    <textarea id="notes" placeholder="أي تفاصيل إضافية للطلب"></textarea>
+  </div>
+
+  <div class="total-box">
+    <div class="total-row">
+      <span>عدد القطع</span>
+      <strong id="summaryQty">1 قطعة</strong>
     </div>
 
-    <div class="product">
-      <img
-        src="https://drive.google.com/thumbnail?id=1QMTpGw7mxF180nJLYxDJDZx4c5vvr5hl&sz=w1000"
-        alt="ليجن حفر ليزر"
-      >
-      <h3>حفر ليزر</h3>
+    <div class="total-row" style="margin-top:8px">
+      <span>إجمالي المنتجات</span>
+      <strong class="total-price" id="totalPrice">200 جنيه</strong>
     </div>
 
-  </section>
-
-  <h2 class="section-title">عروض الأسعار 🔥</h2>
-  <p class="section-subtitle">اختاري العرض المناسب ليكي</p>
-
-  <section class="offers">
-
-    <div class="offer active" id="offer1" onclick="setQuantity(1)">
-      <strong>قطعة واحدة</strong>
-      <span>السعر</span>
-      <b>200 جنيه</b>
+    <div class="total-note">
+      الشحن يتم تحديده حسب المحافظة ولا يدخل ضمن إجمالي المنتجات.
     </div>
+  </div>
 
-    <div class="offer" id="offer2" onclick="setQuantity(2)">
-      <strong>قطعتين</strong>
-      <span>السعر</span>
-      <b>350 جنيه</b>
-    </div>
-
-    <div class="offer" id="offer3" onclick="setQuantity(3)">
-      <strong>3 قطع أو أكثر</strong>
-      <span>سعر القطعة</span>
-      <b>150 جنيه</b>
-    </div>
-
-  </section>
-
-  <section class="card">
-    <div class="quantity-box">
-      <div>
-        <strong>عدد القطع المطلوبة</strong><br>
-        <small>استخدمي + أو - لتحديد الكمية</small>
-      </div>
-
-      <div class="quantity-controls">
-        <button type="button" onclick="changeQuantity(-1)">−</button>
-        <span class="quantity-number" id="quantity">1</span>
-        <button type="button" onclick="changeQuantity(1)">+</button>
-      </div>
-    </div>
-  </section>
-
-  <h2 class="section-title">اختاري موديل ولون كل قطعة 🎨</h2>
-  <p class="section-subtitle">اضغطي على المربعات لاختيار اللون المطلوب</p>
-
-  <section class="pieces" id="pieces"></section>
-
-  <section class="card">
-    <h2 class="card-title">بيانات التوصيل 📦</h2>
-
-    <div class="customer-field">
-      <label for="customerName">الاسم بالكامل</label>
-      <input id="customerName" type="text" placeholder="اكتبي الاسم بالكامل">
-    </div>
-
-    <div class="customer-field">
-      <label for="phone">رقم الموبايل</label>
-      <input id="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx">
-    </div>
-
-    <div class="customer-field">
-      <label for="governorate">المحافظة</label>
-      <input id="governorate" type="text" placeholder="اكتبي المحافظة">
-    </div>
-
-    <div class="customer-field">
-      <label for="address">العنوان بالتفصيل</label>
-      <textarea id="address" placeholder="المنطقة والشارع ورقم العقار وأقرب علامة مميزة"></textarea>
-    </div>
-
-    <div class="customer-field">
-      <label for="notes">ملاحظات إضافية (اختياري)</label>
-      <textarea id="notes" placeholder="أي تفاصيل إضافية للطلب"></textarea>
-    </div>
-
-    <div class="total-box">
-      <div class="total-row">
-        <span>عدد القطع</span>
-        <strong id="summaryQty">1 قطعة</strong>
-      </div>
-
-      <div class="total-row" style="margin-top:8px">
-        <span>إجمالي المنتجات</span>
-        <strong class="total-price" id="totalPrice">200 جنيه</strong>
-      </div>
-
-      <div class="total-note">
-        الشحن يتم تحديده حسب المحافظة ولا يدخل ضمن إجمالي المنتجات.
-      </div>
-    </div>
-
-    <button type="button" class="submit-btn" onclick="sendOrder()">
-      تأكيد الطلب عبر واتساب
-    </button>
-
-  </section>
+  <button type="button" class="submit-btn" onclick="sendOrder()">
+    تأكيد الطلب عبر واتساب
+  </button>
+</section>
 
 </main>
 
@@ -613,10 +606,8 @@ button,input,textarea,select{
 
 <script>
 
-/* رقم واتساب استقبال الطلبات */
 const WHATSAPP_NUMBER = "201080239769";
 
-/* الألوان المتاحة لكل موديل */
 const MODELS = {
   "سادة": [
     {name:"أسود",hex:"#171717"},
@@ -644,26 +635,18 @@ const MODELS = {
 };
 
 let quantity = 1;
+let selections = [{model:"",color:""}];
 
-let selections = [
-  {model:"",color:""}
-];
-
-/* حساب السعر */
 function calculateTotal(qty){
   if(qty === 1) return 200;
   if(qty === 2) return 350;
   return qty * 150;
 }
 
-/* تحديث الكمية */
 function changeQuantity(change){
-
   const newQuantity = quantity + change;
 
-  if(newQuantity < 1 || newQuantity > 30){
-    return;
-  }
+  if(newQuantity < 1 || newQuantity > 30) return;
 
   quantity = newQuantity;
 
@@ -677,9 +660,7 @@ function changeQuantity(change){
   updatePrice();
 }
 
-/* اختيار عرض سريع */
 function setQuantity(qty){
-
   quantity = qty;
 
   while(selections.length < quantity){
@@ -692,11 +673,9 @@ function setQuantity(qty){
   updatePrice();
 }
 
-/* رسم قطع الطلب */
 function renderPieces(){
 
   const container = document.getElementById("pieces");
-
   container.innerHTML = "";
 
   document.getElementById("quantity").textContent = quantity;
@@ -727,9 +706,7 @@ function renderPieces(){
     select.appendChild(emptyOption);
 
     Object.keys(MODELS).forEach(model=>{
-
       const option = document.createElement("option");
-
       option.value = model;
       option.textContent = model;
 
@@ -754,7 +731,6 @@ function renderPieces(){
       colorGrid.innerHTML = "";
 
       if(!select.value){
-
         hint.textContent = "اختاري الموديل أولًا لعرض الألوان المتاحة.";
         return;
       }
@@ -764,7 +740,6 @@ function renderPieces(){
       MODELS[select.value].forEach(color=>{
 
         const button = document.createElement("button");
-
         button.type = "button";
         button.className = "color-option";
 
@@ -789,9 +764,7 @@ function renderPieces(){
         button.appendChild(check);
 
         button.addEventListener("click",()=>{
-
           selections[index].color = color.name;
-
           renderPieces();
         });
 
@@ -800,10 +773,8 @@ function renderPieces(){
     }
 
     select.addEventListener("change",()=>{
-
       selections[index].model = select.value;
       selections[index].color = "";
-
       renderPieces();
     });
 
@@ -820,7 +791,6 @@ function renderPieces(){
   });
 }
 
-/* تحديث الأسعار والعروض */
 function updatePrice(){
 
   const total = calculateTotal(quantity);
@@ -844,7 +814,6 @@ function updatePrice(){
   );
 }
 
-/* تأكيد الطلب وإرساله لواتساب */
 function sendOrder(){
 
   const name = document.getElementById("customerName").value.trim();
@@ -854,13 +823,11 @@ function sendOrder(){
   const notes = document.getElementById("notes").value.trim();
 
   if(!name || !phone || !governorate || !address){
-
     alert("من فضلك كملي بيانات الاسم والموبايل والمحافظة والعنوان.");
     return;
   }
 
   if(!/^[0-9+\s-]{8,15}$/.test(phone)){
-
     alert("من فضلك راجعي رقم الموبايل.");
     return;
   }
@@ -868,13 +835,11 @@ function sendOrder(){
   for(let i=0;i<quantity;i++){
 
     if(!selections[i].model){
-
       alert("اختاري موديل القطعة رقم " + (i+1));
       return;
     }
 
     if(!selections[i].color){
-
       alert("اختاري لون القطعة رقم " + (i+1));
       return;
     }
@@ -896,7 +861,6 @@ function sendOrder(){
   message += "\nعدد القطع: " + quantity;
 
   selections.forEach((item,index)=>{
-
     message += "\n\n▪️ القطعة رقم " + (index+1);
     message += "\nالموديل: " + item.model;
     message += "\nاللون: " + item.color;
@@ -921,11 +885,10 @@ function sendOrder(){
   window.open(whatsappURL,"_blank");
 }
 
-/* تشغيل الصفحة */
 renderPieces();
 updatePrice();
 
 </script>
 
 </body>
-</html>
+  </html>
