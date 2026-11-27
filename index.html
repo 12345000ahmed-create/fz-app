@@ -117,13 +117,15 @@ button,input,textarea,select{font-family:inherit}
   margin:0 0 15px;
 }
 
+/* صور الموديلات - مساحة أكبر والصورة كاملة */
 .products{
   display:grid;
-  grid-template-columns:repeat(3,1fr);
+  grid-template-columns:repeat(3,minmax(0,1fr));
   gap:10px;
 }
 
 .product{
+  min-width:0;
   background:white;
   border:1px solid var(--border);
   border-radius:14px;
@@ -135,15 +137,16 @@ button,input,textarea,select{font-family:inherit}
 .product img{
   display:block;
   width:100%;
-  aspect-ratio:1/1;
-  object-fit:cover;
-  background:#eee;
+  height:220px;
+  object-fit:contain;
+  background:#fff;
 }
 
 .product h3{
-  font-size:13px;
+  font-size:14px;
   color:var(--navy);
-  margin:8px 2px;
+  margin:9px 2px;
+  font-weight:900;
 }
 
 .offers{
@@ -434,9 +437,16 @@ button,input,textarea,select{font-family:inherit}
   margin-top:5px;
 }
 
+@media(max-width:480px){
+  .product img{
+    height:190px;
+  }
+}
+
 @media(max-width:380px){
   .products{gap:6px}
-  .product h3{font-size:11px}
+  .product img{height:170px}
+  .product h3{font-size:12px}
   .offers{gap:5px}
   .offer strong{font-size:14px}
   .offer b{font-size:13px}
@@ -475,27 +485,27 @@ button,input,textarea,select{font-family:inherit}
 
   <div class="product">
     <img
-      src="https://drive.google.com/uc?export=view&id=1vQugfpgV-d-7J6qBoju1-r9672SMw6FB"
-      onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1vQugfpgV-d-7J6qBoju1-r9672SMw6FB&sz=w1000'"
+      src="https://drive.google.com/thumbnail?id=1vQugfpgV-d-7J6qBoju1-r9672SMw6FB&sz=w1000"
       alt="ليجن سادة"
+      loading="eager"
     >
     <h3>سادة</h3>
   </div>
 
   <div class="product">
     <img
-      src="https://drive.google.com/uc?export=view&id=1YuaJpxpe-ZCscvJ9z_pNKguZKcOCMBsQ"
-      onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1YuaJpxpe-ZCscvJ9z_pNKguZKcOCMBsQ&sz=w1000'"
+      src="https://drive.google.com/thumbnail?id=1YuaJpxpe-ZCscvJ9z_pNKguZKcOCMBsQ&sz=w1000"
       alt="ليجن مضلع"
+      loading="eager"
     >
     <h3>مضلع</h3>
   </div>
 
   <div class="product">
     <img
-      src="https://drive.google.com/uc?export=view&id=1QMTpGw7mxF180nJLYxDJDZx4c5vvr5hl"
-      onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1QMTpGw7mxF180nJLYxDJDZx4c5vvr5hl&sz=w1000'"
+      src="https://drive.google.com/thumbnail?id=1QMTpGw7mxF180nJLYxDJDZx4c5vvr5hl&sz=w1000"
       alt="ليجن حفر ليزر"
+      loading="eager"
     >
     <h3>حفر ليزر</h3>
   </div>
@@ -644,6 +654,7 @@ function calculateTotal(qty){
 }
 
 function changeQuantity(change){
+
   const newQuantity = quantity + change;
 
   if(newQuantity < 1 || newQuantity > 30) return;
@@ -661,6 +672,7 @@ function changeQuantity(change){
 }
 
 function setQuantity(qty){
+
   quantity = qty;
 
   while(selections.length < quantity){
@@ -706,6 +718,7 @@ function renderPieces(){
     select.appendChild(emptyOption);
 
     Object.keys(MODELS).forEach(model=>{
+
       const option = document.createElement("option");
       option.value = model;
       option.textContent = model;
@@ -891,4 +904,4 @@ updatePrice();
 </script>
 
 </body>
-  </html>
+</html>
