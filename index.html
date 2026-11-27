@@ -2,89 +2,930 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>الفيروز | ELFAIROZ FASHION STORE</title>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14243b">
+<title>الفيروز | الليجن الشتوي</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:'Cairo',sans-serif;background:#F8F6F1;color:#101A3A}
-header{position:sticky;top:0;z-index:20;background:#101A3A;color:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center}
-.logo{font-family:'Amiri',serif;font-size:28px;line-height:1}.logo span{color:#C9A24B;font-size:15px;display:block;letter-spacing:3px}
-.cartBtn{background:#C9A24B;color:#101A3A;border:0;padding:10px 16px;border-radius:999px;font-weight:900;cursor:pointer;font-size:15px}
-.hero{background:linear-gradient(135deg,#101A3A,#1E2F5E);color:#fff;padding:28px 16px;text-align:center;border-radius:0 0 28px 28px}
-.hero h1{margin:4px 0;font-size:30px}.hero p{color:#E8D9A8;margin:6px 0 16px}
-.btnGold{background:#C9A24B;color:#101A3A;border:0;padding:14px 22px;border-radius:14px;font-weight:900;font-size:17px;cursor:pointer;width:100%}
-.btnDark{background:#101A3A;color:#fff;border:0;padding:13px;border-radius:12px;font-weight:800;cursor:pointer;width:100%}
-.btnGhost{background:#fff;border:2px solid #101A3A;color:#101A3A;padding:10px;border-radius:12px;font-weight:800;cursor:pointer}
-.wrap{max-width:980px;margin:auto;padding:14px}
-.secTitle{font-size:22px;font-weight:900;margin:22px 4px 10px}
-.offer{background:#FFF3D6;border:1px solid #E8C87A;padding:12px;border-radius:16px;text-align:center;font-weight:800}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:600px){.grid{grid-template-columns:1fr}}
-.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.07);border:1px solid #eee}
-.card img{width:100%;height:280px;object-fit:cover;background:#EDE8DB;display:block}
-.cardBody{padding:12px}.cardBody h3{margin:0 0 4px;font-size:18px}.muted{color:#666;font-size:13px;line-height:1.6}
-.price{color:#8A6A1A;font-weight:900;margin:8px 0}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;z-index:50;overflow:auto}
-.modal.open{display:block}.sheet{max-width:680px;margin:18px auto;background:#fff;border-radius:22px;padding:16px}
-.piece{border:1px solid #E5DDC8;border-radius:16px;padding:12px;margin:10px 0;background:#FFFCF5}
-.piece h4{margin:0 0 8px;color:#101A3A}
-label{font-weight:800;font-size:14px;display:block;margin:10px 0 6px}
-select,input,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:12px;font-size:16px;font-family:inherit;background:#fff}
-.colors{display:flex;flex-wrap:wrap;gap:10px}
-.colorBtn{width:52px;text-align:center;cursor:pointer;background:none;border:0;padding:0}
-.swatch{width:46px;height:46px;border-radius:50%;border:2px solid #ddd;display:flex;align-items:center;justify-content:center;font-size:20px;color:#fff;text-shadow:0 1px 3px #000;margin:auto}
-.colorBtn.sel .swatch{border:3px solid #C9A24B;box-shadow:0 0 0 3px #FFF3D6}
-.cname{font-size:11px;margin-top:3px;display:block}
-.modelBtn{padding:10px 12px;border:2px solid #ddd;background:#fff;border-radius:999px;cursor:pointer;font-weight:700;margin:3px}
-.modelBtn.sel{background:#101A3A;color:#fff;border-color:#101A3A}
-.cartItem{display:flex;gap:10px;background:#fff;border-radius:16px;padding:10px;margin:8px 0;border:1px solid #eee}.cartItem img{width:78px;height:90px;object-fit:cover;border-radius:12px}
-.totalBox{background:#101A3A;color:#fff;border-radius:18px;padding:16px;margin:14px 0}.totalBox div{display:flex;justify-content:space-between;padding:5px 0}.totalBox .big{font-size:20px;font-weight:900;color:#F2D98C}
-.note{background:#FFF8E1;padding:12px;border-radius:12px;font-size:13px;line-height:1.7}
-.hidden{display:none!important}.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:600px){.row2{grid-template-columns:1fr}}
-footer{text-align:center;padding:20px;color:#777;font-size:13px}
+:root{
+  --navy:#14243b;
+  --navy2:#203653;
+  --gold:#c7a66a;
+  --cream:#f8f5ef;
+  --white:#fff;
+  --text:#252525;
+  --muted:#777;
+  --green:#16834a;
+  --border:#e8e0d3;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:'Cairo',sans-serif;
+  background:var(--cream);
+  color:var(--text);
+}
+
+button,input,textarea,select{
+  font-family:inherit;
+}
+
+.header{
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:17px 10px;
+  border-bottom:3px solid var(--gold);
+}
+
+.logo{
+  font-size:27px;
+  font-weight:900;
+  color:var(--gold);
+}
+
+.logo-sub{
+  font-size:11px;
+  letter-spacing:2px;
+  color:#eee;
+}
+
+.hero{
+  width:100%;
+  background:#17243a;
+  overflow:hidden;
+}
+
+.hero img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:850px;
+  object-fit:contain;
+}
+
+.container{
+  width:min(100% - 24px,760px);
+  margin:auto;
+  padding-bottom:35px;
+}
+
+.intro{
+  text-align:center;
+  padding:25px 5px 15px;
+}
+
+.intro h1{
+  font-size:25px;
+  font-weight:900;
+  color:var(--navy);
+  margin:0 0 7px;
+}
+
+.intro p{
+  font-size:13px;
+  color:var(--muted);
+  margin:0;
+}
+
+.size-badge{
+  display:inline-block;
+  background:#eee5d4;
+  color:#725426;
+  padding:6px 18px;
+  border-radius:30px;
+  font-weight:800;
+  font-size:13px;
+  margin-top:12px;
+}
+
+.section-title{
+  text-align:center;
+  color:var(--navy);
+  font-size:21px;
+  font-weight:900;
+  margin:25px 0 5px;
+}
+
+.section-subtitle{
+  text-align:center;
+  color:var(--muted);
+  font-size:12px;
+  margin:0 0 15px;
+}
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+}
+
+.product{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:14px;
+  overflow:hidden;
+  text-align:center;
+  box-shadow:0 4px 12px #00000008;
+}
+
+.product img{
+  display:block;
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+}
+
+.product h3{
+  font-size:13px;
+  color:var(--navy);
+  margin:8px 2px;
+}
+
+.offers{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:9px;
+  margin:15px 0;
+}
+
+.offer{
+  background:white;
+  border:2px solid var(--border);
+  border-radius:13px;
+  padding:12px 4px;
+  text-align:center;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.offer.active{
+  border-color:var(--gold);
+  background:#fff9ed;
+  box-shadow:0 3px 12px #c7a66a30;
+}
+
+.offer strong{
+  display:block;
+  color:var(--navy);
+  font-size:17px;
+  font-weight:900;
+}
+
+.offer span{
+  display:block;
+  color:#777;
+  font-size:11px;
+}
+
+.offer b{
+  display:block;
+  color:#a47b38;
+  font-size:16px;
+  margin-top:5px;
+}
+
+.card{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:16px;
+  margin-top:16px;
+  box-shadow:0 4px 14px #00000007;
+}
+
+.card-title{
+  color:var(--navy);
+  font-size:18px;
+  font-weight:900;
+  margin:0 0 13px;
+}
+
+.quantity-box{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+}
+
+.quantity-box small{
+  color:#888;
+  font-size:11px;
+}
+
+.quantity-controls{
+  display:flex;
+  align-items:center;
+  gap:13px;
+}
+
+.quantity-controls button{
+  width:40px;
+  height:40px;
+  border:0;
+  border-radius:10px;
+  background:var(--navy);
+  color:white;
+  font-size:23px;
+  font-weight:900;
+  cursor:pointer;
+}
+
+.quantity-number{
+  min-width:25px;
+  text-align:center;
+  font-size:22px;
+  font-weight:900;
+}
+
+.pieces{
+  display:grid;
+  gap:13px;
+}
+
+.piece{
+  background:#fcfbf8;
+  border:1px solid var(--border);
+  border-radius:13px;
+  padding:13px;
+}
+
+.piece-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:12px;
+}
+
+.piece-title{
+  color:var(--navy);
+  font-size:15px;
+  font-weight:900;
+}
+
+.piece label{
+  display:block;
+  color:#444;
+  font-size:13px;
+  font-weight:800;
+  margin:10px 0 7px;
+}
+
+.model-select{
+  width:100%;
+  padding:11px;
+  border:1px solid #ddd5c8;
+  border-radius:9px;
+  background:white;
+  font-size:14px;
+  outline:none;
+}
+
+.color-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+}
+
+.color-option{
+  border:2px solid #e5e0d7;
+  background:white;
+  border-radius:10px;
+  padding:8px 4px;
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:6px;
+  min-height:72px;
+  transition:.15s;
+}
+
+.color-option.selected{
+  border-color:var(--gold);
+  background:#fff8e9;
+  box-shadow:0 0 0 1px var(--gold);
+}
+
+.color-circle{
+  width:27px;
+  height:27px;
+  border-radius:50%;
+  border:1px solid #00000020;
+  display:block;
+}
+
+.color-name{
+  font-size:12px;
+  font-weight:800;
+  color:#333;
+}
+
+.check-mark{
+  display:none;
+  color:#98702e;
+  font-size:11px;
+  font-weight:900;
+}
+
+.color-option.selected .check-mark{
+  display:block;
+}
+
+.color-hint{
+  color:#888;
+  font-size:11px;
+  margin-top:8px;
+}
+
+.customer-field{
+  margin-bottom:12px;
+}
+
+.customer-field label{
+  display:block;
+  font-size:13px;
+  font-weight:800;
+  margin-bottom:5px;
+}
+
+.customer-field input,
+.customer-field textarea{
+  width:100%;
+  padding:12px;
+  border:1px solid #ded8cd;
+  border-radius:9px;
+  background:white;
+  font-size:14px;
+  outline:none;
+}
+
+.customer-field textarea{
+  min-height:75px;
+  resize:vertical;
+}
+
+.customer-field input:focus,
+.customer-field textarea:focus{
+  border-color:var(--gold);
+}
+
+.total-box{
+  background:var(--navy);
+  color:white;
+  padding:17px;
+  border-radius:14px;
+  margin-top:18px;
+}
+
+.total-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  font-size:14px;
+}
+
+.total-price{
+  color:var(--gold);
+  font-size:27px;
+  font-weight:900;
+}
+
+.total-note{
+  border-top:1px solid #ffffff30;
+  padding-top:10px;
+  margin-top:10px;
+  color:#ddd;
+  font-size:11px;
+}
+
+.submit-btn{
+  width:100%;
+  border:0;
+  border-radius:12px;
+  background:var(--green);
+  color:white;
+  font-size:17px;
+  font-weight:900;
+  padding:15px;
+  margin-top:16px;
+  cursor:pointer;
+}
+
+.submit-btn:active{
+  transform:scale(.99);
+}
+
+.footer{
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:20px 10px;
+  border-top:3px solid var(--gold);
+}
+
+.footer strong{
+  color:var(--gold);
+  font-size:19px;
+}
+
+.footer small{
+  display:block;
+  font-size:11px;
+  margin-top:5px;
+}
+
+@media(max-width:380px){
+  .products{gap:6px}
+  .product h3{font-size:11px}
+  .offers{gap:5px}
+  .offer strong{font-size:14px}
+  .offer b{font-size:13px}
+  .color-grid{gap:6px}
+  .color-name{font-size:11px}
+}
 </style>
 </head>
+
 <body>
-<header><div class="logo">الفيروز <span>ELFAIROZ</span></div><button class="cartBtn" onclick="openCart()">🛒 السلة (<span id="cartCount">0</span>)</button></header>
-<div class="hero"><h1>أناقتك تبدأ من الفيروز</h1><p>قطن ليكرا • ريب مضلع • مرونة وراحة طول اليوم</p><button class="btnGold" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">تسوّقي الآن ↓</button></div>
-<div class="wrap"><div class="offer">🔥 عروض اليوم: من 4 قطع الديربي بـ 75 ج للقطعة • الدفاية من 3 قطع بـ 150 ج • البرا بوش باكت 3 قطع بـ 300 ج بدل 350 ج</div><div class="secTitle" id="products">أقسام المنتجات</div><div class="grid" id="productGrid"></div><div class="note" style="margin-top:20px">💡 ازاي تطلبي؟ اختاري المنتج → اختاري العرض → اختاري كل قطعة لوحدها (الموديل واللون والمقاس) → أضيفي للسلة → كمّلي بياناتك → راجعي الطلب والشحن → أكّدي على واتساب.</div></div>
-<footer>ELFAIROZ FASHION STORE • الدفع عند الاستلام • واتساب 01080239769</footer>
-<div class="modal" id="pickerModal"><div class="sheet"><div style="display:flex;justify-content:space-between"><h2 id="pickerTitle" style="margin:0"></h2><button onclick="closeModal('pickerModal')" style="border:0;background:#eee;width:36px;height:36px;border-radius:50%">✕</button></div><p class="muted" id="pickerDesc"></p><div id="pickerImgBox"></div><label>اختاري العرض / عدد القطع</label><select id="offerSelect" onchange="renderPieces()"></select><div id="priceHint" class="price"></div><div id="piecesBox"></div><button class="btnGold" onclick="addToCart()">إضافة للسلة ✓</button></div></div>
-<div class="modal" id="cartModal"><div class="sheet"><div style="display:flex;justify-content:space-between"><h2 style="margin:0">سلة المشتريات</h2><button onclick="closeModal('cartModal')" style="border:0;background:#eee;width:36px;height:36px;border-radius:50%">✕</button></div><div id="cartList"></div><div id="cartEmpty" class="muted" style="text-align:center;padding:20px">السلة فاضية لسه ❤️</div><div id="cartFooter" class="hidden"><div class="totalBox"><div><span>إجمالي المنتجات</span><b id="cartTotal">0 ج</b></div><div style="font-size:12px;color:#ccc">مصاريف الشحن هتظهر في صفحة المراجعة</div></div><button class="btnGold" onclick="openCheckout()">إتمام الطلب →</button><button class="btnGhost" onclick="closeModal('cartModal')" style="width:100%;margin-top:8px">إضافة منتجات أخرى</button></div></div></div>
-<div class="modal" id="checkoutModal"><div class="sheet"><div style="display:flex;justify-content:space-between"><h2 style="margin:0">بيانات التوصيل</h2><button onclick="closeModal('checkoutModal')" style="border:0;background:#eee;width:36px;height:36px;border-radius:50%">✕</button></div><label>الاسم بالكامل *</label><input id="fName" placeholder="مثال: سارة أحمد"><label>رقم التليفون *</label><input id="fPhone" placeholder="01xxxxxxxxx" inputmode="numeric"><label>رقم تليفون إضافي (اختياري)</label><input id="fPhone2" placeholder="اختياري"><div class="row2"><div><label>المحافظة *</label><select id="fGov" onchange="onGovChange()"></select></div><div><label>المدينة / المركز *</label><select id="fCity"></select></div></div><label>العنوان بالتفصيل *</label><textarea id="fAddress" rows="2" placeholder="الشارع - رقم العمارة - الدور - الشقة"></textarea><label>ملاحظات إضافية (اختياري)</label><textarea id="fNotes" rows="2"></textarea><button class="btnGold" onclick="goReview()" style="margin-top:12px">مراجعة الطلب والشحن →</button></div></div>
-<div class="modal" id="reviewModal"><div class="sheet"><div style="display:flex;justify-content:space-between"><h2 style="margin:0">مراجعة الطلب النهائية</h2><button onclick="closeModal('reviewModal')" style="border:0;background:#eee;width:36px;height:36px;border-radius:50%">✕</button></div><div id="reviewBox"></div><button class="btnGold" onclick="sendWhatsApp()">تأكيد الطلب عبر واتساب ✅</button><button class="btnGhost" onclick="closeModal('reviewModal');openCart()" style="width:100%;margin-top:8px">← تعديل الطلب</button></div></div>
+
+<header class="header">
+  <div class="logo">الفيروز</div>
+  <div class="logo-sub">ELFAIROZ FASHION STORE</div>
+</header>
+
+<section class="hero">
+  <img
+    src="https://drive.google.com/thumbnail?id=1kI-U2eBdBG4oERb_69e7zk1SBIPdZXVb&sz=w1600"
+    alt="الليجن الشتوي"
+  >
+</section>
+
+<main class="container">
+
+  <section class="intro">
+    <h1>دفا وأناقة في قطعة واحدة ❤️</h1>
+    <p>اختاري موديلاتك وألوانك واستمتعي بأقوى عروض الليجن الشتوي.</p>
+    <div class="size-badge">المقاس من 80 إلى 110 كيلو</div>
+  </section>
+
+  <h2 class="section-title">الموديلات المتاحة</h2>
+  <p class="section-subtitle">اختاري من بين 3 موديلات مميزة</p>
+
+  <section class="products">
+
+    <div class="product">
+      <img
+        src="https://drive.google.com/thumbnail?id=1vQugfpgV-d-7J6qBoju1-r9672SMw6FB&sz=w1000"
+        alt="ليجن سادة"
+      >
+      <h3>سادة</h3>
+    </div>
+
+    <div class="product">
+      <img
+        src="https://drive.google.com/thumbnail?id=1YuaJpxpe-ZCscvJ9z_pNKguZKcOCMBsQ&sz=w1000"
+        alt="ليجن مضلع"
+      >
+      <h3>مضلع</h3>
+    </div>
+
+    <div class="product">
+      <img
+        src="https://drive.google.com/thumbnail?id=1QMTpGw7mxF180nJLYxDJDZx4c5vvr5hl&sz=w1000"
+        alt="ليجن حفر ليزر"
+      >
+      <h3>حفر ليزر</h3>
+    </div>
+
+  </section>
+
+  <h2 class="section-title">عروض الأسعار 🔥</h2>
+  <p class="section-subtitle">اختاري العرض المناسب ليكي</p>
+
+  <section class="offers">
+
+    <div class="offer active" id="offer1" onclick="setQuantity(1)">
+      <strong>قطعة واحدة</strong>
+      <span>السعر</span>
+      <b>200 جنيه</b>
+    </div>
+
+    <div class="offer" id="offer2" onclick="setQuantity(2)">
+      <strong>قطعتين</strong>
+      <span>السعر</span>
+      <b>350 جنيه</b>
+    </div>
+
+    <div class="offer" id="offer3" onclick="setQuantity(3)">
+      <strong>3 قطع أو أكثر</strong>
+      <span>سعر القطعة</span>
+      <b>150 جنيه</b>
+    </div>
+
+  </section>
+
+  <section class="card">
+    <div class="quantity-box">
+      <div>
+        <strong>عدد القطع المطلوبة</strong><br>
+        <small>استخدمي + أو - لتحديد الكمية</small>
+      </div>
+
+      <div class="quantity-controls">
+        <button type="button" onclick="changeQuantity(-1)">−</button>
+        <span class="quantity-number" id="quantity">1</span>
+        <button type="button" onclick="changeQuantity(1)">+</button>
+      </div>
+    </div>
+  </section>
+
+  <h2 class="section-title">اختاري موديل ولون كل قطعة 🎨</h2>
+  <p class="section-subtitle">اضغطي على المربعات لاختيار اللون المطلوب</p>
+
+  <section class="pieces" id="pieces"></section>
+
+  <section class="card">
+    <h2 class="card-title">بيانات التوصيل 📦</h2>
+
+    <div class="customer-field">
+      <label for="customerName">الاسم بالكامل</label>
+      <input id="customerName" type="text" placeholder="اكتبي الاسم بالكامل">
+    </div>
+
+    <div class="customer-field">
+      <label for="phone">رقم الموبايل</label>
+      <input id="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx">
+    </div>
+
+    <div class="customer-field">
+      <label for="governorate">المحافظة</label>
+      <input id="governorate" type="text" placeholder="اكتبي المحافظة">
+    </div>
+
+    <div class="customer-field">
+      <label for="address">العنوان بالتفصيل</label>
+      <textarea id="address" placeholder="المنطقة والشارع ورقم العقار وأقرب علامة مميزة"></textarea>
+    </div>
+
+    <div class="customer-field">
+      <label for="notes">ملاحظات إضافية (اختياري)</label>
+      <textarea id="notes" placeholder="أي تفاصيل إضافية للطلب"></textarea>
+    </div>
+
+    <div class="total-box">
+      <div class="total-row">
+        <span>عدد القطع</span>
+        <strong id="summaryQty">1 قطعة</strong>
+      </div>
+
+      <div class="total-row" style="margin-top:8px">
+        <span>إجمالي المنتجات</span>
+        <strong class="total-price" id="totalPrice">200 جنيه</strong>
+      </div>
+
+      <div class="total-note">
+        الشحن يتم تحديده حسب المحافظة ولا يدخل ضمن إجمالي المنتجات.
+      </div>
+    </div>
+
+    <button type="button" class="submit-btn" onclick="sendOrder()">
+      تأكيد الطلب عبر واتساب
+    </button>
+
+  </section>
+
+</main>
+
+<footer class="footer">
+  <strong>الفيروز</strong>
+  <small>ELFAIROZ FASHION STORE</small>
+  <small>شكرًا لثقتكم ❤️</small>
+</footer>
+
 <script>
-const WA_NUMBER="201080239769";
-const IMGS={
-derby:"https://drive.google.com/thumbnail?id=1KYGaZpezLXl0Vd9eqMVW87YHY2gBfwdQ&sz=w1000",
-hearts:"https://drive.google.com/thumbnail?id=1gYos4r2DZpW69OKx2lYe8NGVmSlLikV5&sz=w1000",
-short:"https://drive.google.com/thumbnail?id=18cHc1JZ7F7TecDX-2zrIdDeEKhYPJceK&sz=w1000",
-jeans:"https://drive.google.com/thumbnail?id=1hsmLb5R7OEBIowVfFOi7KpX11YgQFzd-&sz=w1000",
-dafaya:"https://drive.google.com/thumbnail?id=1EJMM6MjhFR9qobgxUenAIv34qyZOwtGZ&sz=w1000",
-bra:"https://drive.google.com/thumbnail?id=18xsCFyfVcHZrrNow-JT0SAKO9NgCGUJ2&sz=w1000"};
-const COLORS={"أسود":"#111111","كحلي":"#1B2A4A","بني":"#6B4226","رصاصي":"#8A8A8A","أزرق":"#2E6BC2","أبيض":"#FFFFFF","أوف وايت":"#F5EEDD","بنفسجي":"#7B4BA6","بيج":"#D8C39A","نبيتي":"#6E1423","زيتي":"#4A5D23","بترولي":"#1F6B6B","بيبي بينك":"#FFC0CB","فوشيا":"#D63384","كافيه":"#A67C52"};
-const GOVS={"القاهرة":["مدينة نصر","المعادي","مصر الجديدة","حلوان","شبرا","التجمع","مدينة السلام","أخرى"],"الجيزة":["الدقي","الهرم","فيصل","6 أكتوبر","الشيخ زايد","إمبابة","الصف","العياط","أخرى"],"الإسكندرية":["سيدي جابر","سموحة","المنتزه","العجمي","أخرى"],"مطروح":["مرسى مطروح","الضبعة","الحمام","سيوة","أخرى"],"البحر الأحمر":["الغردقة","مرسى علم","القصير","أخرى"],"شمال سيناء":["العريش","رفح","أخرى"],"جنوب سيناء":["شرم الشيخ","دهب","الطور","أخرى"],"الوادي الجديد":["الخارجة","الداخلة","أخرى"],"أسيوط":["أسيوط","ديروط","أخرى"],"سوهاج":["سوهاج","جرجا","أخرى"],"قنا":["قنا","نجع حمادي","أخرى"],"الأقصر":["الأقصر","أخرى"],"أسوان":["أسوان","كوم أمبو","أخرى"],"المنيا":["المنيا","ملوي","أخرى"],"بني سويف":["بني سويف","أخرى"],"الفيوم":["الفيوم","أخرى"],"الدقهلية":["المنصورة","ميت غمر","أخرى"],"الشرقية":["الزقازيق","العاشر من رمضان","أخرى"],"الغربية":["طنطا","المحلة","أخرى"],"المنوفية":["شبين الكوم","أخرى"],"القليوبية":["بنها","شبرا الخيمة","أخرى"],"كفر الشيخ":["كفر الشيخ","أخرى"],"دمياط":["دمياط","أخرى"],"بورسعيد":["بورسعيد","أخرى"],"الإسماعيلية":["الإسماعيلية","أخرى"],"السويس":["السويس","أخرى"],"البحيرة":["دمنهور","كفر الدوار","أخرى"]};
-function shippingFor(gov,city){if(["البحر الأحمر","الوادي الجديد","مطروح","شمال سيناء","جنوب سيناء"].includes(gov)) return 120; if(city==="الصف"||city==="العياط") return 90; if(["أسيوط","سوهاج","قنا","الأقصر","أسوان","المنيا","بني سويف","الفيوم"].includes(gov)) return 90; return 75;}
-const PRODUCTS=[
-{id:"derby",name:"ليجن الديربي المضلع",desc:"قطن ليكرا • ريب مضلع طولي • مرونة لسهولة الحركة • معالجة ضد الوبر والانكماش",img:IMGS.derby,colors:["أسود","كحلي","بني","رصاصي","أزرق","أبيض","أوف وايت","بنفسجي","بيج","نبيتي","زيتي","بترولي","بيبي بينك","فوشيا"],offers:[{qty:2,total:200,label:"قطعتان - 200 ج"},{qty:3,total:250,label:"3 قطع عرض خاص - 250 ج"},{qty:4,total:300,label:"4 قطع - 300 ج"},{qty:5,total:375,label:"5 قطع - 375 ج"},{qty:6,total:420,label:"6 قطع - 420 ج"},{qty:7,total:490,label:"7 قطع - 490 ج"},{qty:8,total:560,label:"8 قطع - 560 ج"},{qty:9,total:630,label:"9 قطع - 630 ج"},{qty:10,total:700,label:"10 قطع - 700 ج"},{qty:11,total:770,label:"11 قطعة - 770 ج"},{qty:12,total:780,label:"12 قطعة - 780 ج"}],hasSize:true},
-{id:"hearts",name:"ليجن القلوب",desc:"قطن ليكرا • تصميم القلوب المميز • المقاس من 50 إلى 100 كيلو",img:IMGS.hearts,colors:["أسود","كحلي","بني","رصاصي","بيج","أزرق"],offers:[{qty:1,total:150,label:"قطعة واحدة - 150 ج"},{qty:2,total:220,label:"قطعتان - 220 ج"},{qty:3,total:270,label:"3 قطع - 270 ج"},{qty:4,total:320,label:"4 قطع - 320 ج"},{qty:5,total:375,label:"5 قطع - 375 ج"},{qty:6,total:450,label:"6 قطع - 450 ج"},{qty:7,total:525,label:"7 قطع - 525 ج"}],hasSize:true},
-{id:"short",name:"الشورت المضلع",desc:"شورت مضلع عملي ومريح للاستخدام اليومي",img:IMGS.short,colors:["أسود","كحلي","بني","رصاصي","بيج","أزرق","أبيض","نبيتي"],offers:[{qty:2,total:160,label:"قطعتان - 160 ج"},{qty:3,total:210,label:"3 قطع - 210 ج"},{qty:4,total:260,label:"4 قطع - 260 ج"},{qty:5,total:300,label:"5 قطع - 300 ج"},{qty:6,total:360,label:"6 قطع - 360 ج"},{qty:7,total:420,label:"7 قطع - 420 ج"},{qty:8,total:480,label:"8 قطع - 480 ج"}],hasSize:true},
-{id:"jeans",name:"ليجن شكل الجينز",desc:"شكل الجينز الأنيق بخامة مريحة ومرنة",img:IMGS.jeans,colors:["أسود","رصاصي","بني"],offers:[{qty:1,total:170,label:"قطعة واحدة - 170 ج"},{qty:2,total:260,label:"قطعتان - 260 ج"},{qty:3,total:340,label:"3 قطع - 340 ج"},{qty:4,total:430,label:"4 قطع - 430 ج"}],hasSize:true},
-{id:"dafaya",name:"ليجن الدفاية الشتوي",desc:"مبطن ودافئ للشتاء • المقاس من 50 إلى 100 كيلو",img:IMGS.dafaya,models:[{name:"المبطن السادة",colors:["بني","كحلي","كافيه","بيج","أسود","رصاصي"]},{name:"المضلع المبطن",colors:["أسود","رصاصي"]},{name:"رسمة ورق الشجر",colors:["أسود","كحلي"]}],offers:[{qty:1,total:199,label:"قطعة واحدة - 199 ج"},{qty:2,total:350,label:"قطعتان - 350 ج"},{qty:3,total:450,label:"3 قطع - 450 ج"},{qty:4,total:600,label:"4 قطع - 600 ج"},{qty:5,total:750,label:"5 قطع - 750 ج"},{qty:6,total:840,label:"6 قطع - 840 ج"},{qty:7,total:980,label:"7 قطع - 980 ج"}],hasSize:true},
-{id:"bra",name:"سوفت برا بوش مبطن",desc:"قطن ليكرا مستورد • ناعم ومرن • بوش مبطن • باكت 3 قطع بألوان مختلفة (باكت مغلق)",img:IMGS.bra,isBra:true,offers:[{qty:1,total:300,label:"باكت 3 قطع - 300 ج بدل 350 ج"},{qty:2,total:600,label:"2 باكت (6 قطع) - 600 ج"},{qty:3,total:900,label:"3 باكت (9 قطع) - 900 ج"},{qty:4,total:1200,label:"4 باكت (12 قطعة) - 1200 ج"}],hasSize:true},
+
+/* رقم واتساب استقبال الطلبات */
+const WHATSAPP_NUMBER = "201080239769";
+
+/* الألوان المتاحة لكل موديل */
+const MODELS = {
+  "سادة": [
+    {name:"أسود",hex:"#171717"},
+    {name:"بني",hex:"#75452e"},
+    {name:"بيج",hex:"#d9c3a0"},
+    {name:"نبيتي",hex:"#781d38"},
+    {name:"كحلي",hex:"#172c50"},
+    {name:"رصاصي",hex:"#858585"}
+  ],
+
+  "مضلع": [
+    {name:"أسود",hex:"#171717"},
+    {name:"رصاصي",hex:"#858585"},
+    {name:"بني",hex:"#75452e"},
+    {name:"بيج",hex:"#d9c3a0"}
+  ],
+
+  "حفر ليزر": [
+    {name:"أسود",hex:"#171717"},
+    {name:"بني",hex:"#75452e"},
+    {name:"بيج",hex:"#d9c3a0"},
+    {name:"كحلي",hex:"#172c50"},
+    {name:"رصاصي",hex:"#858585"}
+  ]
+};
+
+let quantity = 1;
+
+let selections = [
+  {model:"",color:""}
 ];
-let cart=[]; try{cart=JSON.parse(localStorage.getItem('fairouz_cart')||'[]')}catch(e){cart=[]} let current=null, selections=[];
-function renderProducts(){document.getElementById('productGrid').innerHTML=PRODUCTS.map(p=>`<div class="card"><img src="${p.img}" alt="${p.name}" onerror="this.src='https://via.placeholder.com/800x800?text='+encodeURIComponent('${p.name}')"><div class="cardBody"><h3>${p.name}</h3><p class="muted">${p.desc}</p><div class="price">${p.isBra?'باكت 3 قطع بـ 300 ج بدل 350 ج':p.offers[0].label+' • '+p.offers[p.offers.length-1].label}</div><button class="btnDark" style="margin-top:10px" onclick="openPicker('${p.id}')">اختيار المنتج →</button></div></div>`).join(''); updateCartCount();}
-function openPicker(id){current=PRODUCTS.find(p=>p.id===id); document.getElementById('pickerTitle').innerText=current.name; document.getElementById('pickerDesc').innerText=current.desc; document.getElementById('pickerImgBox').innerHTML=`<img src="${current.img}" style="width:100%;height:220px;object-fit:cover;border-radius:14px">`; document.getElementById('offerSelect').innerHTML=current.offers.map((o,i)=>`<option value="${i}">${o.label}</option>`).join(''); renderPieces(); openModal('pickerModal');}
-function renderPieces(){const oi=+document.getElementById('offerSelect').value; const offer=current.offers[oi]; document.getElementById('priceHint').innerText=`الإجمالي: ${offer.total} ج`; selections=Array.from({length:offer.qty},()=>({model:current.models?current.models[0].name:"",color:"",size:""})); let html=""; selections.forEach((s,idx)=>{html+=`<div class="piece"><h4>القطعة رقم ${idx+1} ${current.isBra?'(باكت)':''}</h4>`; if(current.models){html+=`<label>الموديل</label><div>${current.models.map(m=>`<button class="modelBtn ${m.name===s.model?'sel':''}" onclick="setModel(${idx},'${m.name}',this)">${m.name}</button>`).join('')}</div><label>اللون</label><div class="colors" id="colors-${idx}">${renderColorsForModel(s.model,idx)}</div>`;} else if(current.isBra){html+=`<div class="muted">باكت مغلق بألوان مختلفة</div><label>المقاس</label><select onchange="selections[${idx}].size=this.value"><option value="">اختاري المقاس</option><option value="مقاس 1 (50-75 ك)">مقاس 1: من 50 إلى 75 كيلو</option><option value="مقاس 2 (75-100 ك)">مقاس 2: من 75 إلى 100 كيلو</option></select>`;} else {html+=`<label>اللون</label><div class="colors">${current.colors.map(c=>`<button class="colorBtn" onclick="setColor(${idx},'${c}',this)"><span class="swatch" style="background:${COLORS[c]}"></span><span class="cname">${c}</span></button>`).join('')}</div><label>المقاس / الوزن</label><select onchange="selections[${idx}].size=this.value"><option value="">اختاري المقاس</option><option>من 50 إلى 65 كيلو</option><option>من 65 إلى 80 كيلو</option><option>من 80 إلى 100 كيلو</option></select>`;} if(current.models && !current.isBra){html+=`<label>المقاس / الوزن</label><select onchange="selections[${idx}].size=this.value"><option value="">اختاري المقاس</option><option>من 50 إلى 65 كيلو</option><option>من 65 إلى 80 كيلو</option><option>من 80 إلى 100 كيلو</option></select>`;} html+=`</div>`;}); document.getElementById('piecesBox').innerHTML=html;}
-function renderColorsForModel(modelName,idx){const m=current.models.find(x=>x.name===modelName)||current.models[0]; return m.colors.map(c=>`<button class="colorBtn" onclick="setColor(${idx},'${c}',this)"><span class="swatch" style="background:${COLORS[c]}"></span><span class="cname">${c}</span></button>`).join('');}
-function setModel(idx,model,btn){selections[idx].model=model; selections[idx].color=""; btn.parentElement.querySelectorAll('.modelBtn').forEach(b=>b.classList.remove('sel')); btn.classList.add('sel'); document.getElementById('colors-'+idx).innerHTML=renderColorsForModel(model,idx);}
-function setColor(idx,color,btn){selections[idx].color=color; btn.parentElement.querySelectorAll('.colorBtn').forEach(b=>{b.classList.remove('sel'); b.querySelector('.swatch').innerHTML='';}); btn.classList.add('sel'); btn.querySelector('.swatch').innerHTML='✓';}
-function addToCart(){const oi=+document.getElementById('offerSelect').value; const offer=current.offers[oi]; for(let i=0;i<selections.length;i++){const s=selections[i]; if(current.isBra && !s.size){alert('اختاري مقاس الباكت رقم '+(i+1)); return;} if(!current.isBra && !s.color){alert('اختاري لون القطعة رقم '+(i+1)); return;} if(!current.isBra && !s.size){alert('اختاري مقاس القطعة رقم '+(i+1)); return;}} cart.push({pid:current.id,name:current.name,img:current.img,qty:offer.qty,total:offer.total,pieces:JSON.parse(JSON.stringify(selections))}); try{localStorage.setItem('fairouz_cart',JSON.stringify(cart))}catch(e){} closeModal('pickerModal'); openCart();}
-function updateCartCount(){document.getElementById('cartCount').innerText=cart.length;}
-function openCart(){updateCartCount(); const list=document.getElementById('cartList'); if(!cart.length){document.getElementById('cartEmpty').classList.remove('hidden'); document.getElementById('cartFooter').classList.add('hidden'); list.innerHTML='';} else {document.getElementById('cartEmpty').classList.add('hidden'); document.getElementById('cartFooter').classList.remove('hidden'); list.innerHTML=cart.map((it,i)=>`<div class="cartItem"><img src="${it.img}"><div style="flex:1"><b>${it.name}</b><div class="muted" style="font-size:12px">${it.pieces.map((p,pi)=>`قطعة ${pi+1}: ${p.model? p.model+' - ':''}${p.color||'باكت مغلق'} - ${p.size}`).join('<br>')}</div><div class="price">${it.total} ج • ${it.qty} ${it.name.includes('برا')?'باكت':'قطعة'}</div></div><button onclick="removeItem(${i})" style="border:0;background:#FFE9E9;color:#B00;padding:8px 10px;border-radius:10px;height:fit-content">حذف</button></div>`).join(''); document.getElementById('cartTotal').innerText=cart.reduce((a,c)=>a+c.total,0)+' ج';} openModal('cartModal');}
-function removeItem(i){cart.splice(i,1); try{localStorage.setItem('fairouz_cart',JSON.stringify(cart))}catch(e){} openCart();}
-function openModal(id){document.getElementById(id).classList.add('open'); document.body.style.overflow='hidden';}
-function closeModal(id){document.getElementById(id).classList.remove('open'); document.body.style.overflow='';}
-function openCheckout(){closeModal('cartModal'); const govSel=document.getElementById('fGov'); govSel.innerHTML=Object.keys(GOVS).map(g=>`<option>${g}</option>`).join(''); onGovChange(); openModal('checkoutModal');}
-function onGovChange(){const gov=document.getElementById('fGov').value; document.getElementById('fCity').innerHTML=GOVS[gov].map(c=>`<option>${c}</option>`).join('');}
-function goReview(){const name=document.getElementById('fName').value.trim
+
+/* حساب السعر */
+function calculateTotal(qty){
+  if(qty === 1) return 200;
+  if(qty === 2) return 350;
+  return qty * 150;
+}
+
+/* تحديث الكمية */
+function changeQuantity(change){
+
+  const newQuantity = quantity + change;
+
+  if(newQuantity < 1 || newQuantity > 30){
+    return;
+  }
+
+  quantity = newQuantity;
+
+  while(selections.length < quantity){
+    selections.push({model:"",color:""});
+  }
+
+  selections = selections.slice(0,quantity);
+
+  renderPieces();
+  updatePrice();
+}
+
+/* اختيار عرض سريع */
+function setQuantity(qty){
+
+  quantity = qty;
+
+  while(selections.length < quantity){
+    selections.push({model:"",color:""});
+  }
+
+  selections = selections.slice(0,quantity);
+
+  renderPieces();
+  updatePrice();
+}
+
+/* رسم قطع الطلب */
+function renderPieces(){
+
+  const container = document.getElementById("pieces");
+
+  container.innerHTML = "";
+
+  document.getElementById("quantity").textContent = quantity;
+
+  selections.forEach((item,index)=>{
+
+    const piece = document.createElement("div");
+    piece.className = "piece";
+
+    const head = document.createElement("div");
+    head.className = "piece-head";
+
+    const title = document.createElement("div");
+    title.className = "piece-title";
+    title.textContent = "القطعة رقم " + (index+1);
+
+    head.appendChild(title);
+
+    const modelLabel = document.createElement("label");
+    modelLabel.textContent = "اختاري الموديل";
+
+    const select = document.createElement("select");
+    select.className = "model-select";
+
+    const emptyOption = document.createElement("option");
+    emptyOption.value = "";
+    emptyOption.textContent = "اختاري الموديل";
+    select.appendChild(emptyOption);
+
+    Object.keys(MODELS).forEach(model=>{
+
+      const option = document.createElement("option");
+
+      option.value = model;
+      option.textContent = model;
+
+      if(item.model === model){
+        option.selected = true;
+      }
+
+      select.appendChild(option);
+    });
+
+    const colorLabel = document.createElement("label");
+    colorLabel.textContent = "اختاري اللون";
+
+    const colorGrid = document.createElement("div");
+    colorGrid.className = "color-grid";
+
+    const hint = document.createElement("div");
+    hint.className = "color-hint";
+
+    function drawColors(){
+
+      colorGrid.innerHTML = "";
+
+      if(!select.value){
+
+        hint.textContent = "اختاري الموديل أولًا لعرض الألوان المتاحة.";
+        return;
+      }
+
+      hint.textContent = "اضغطي على مربع اللون المطلوب.";
+
+      MODELS[select.value].forEach(color=>{
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+        button.className = "color-option";
+
+        if(item.color === color.name){
+          button.classList.add("selected");
+        }
+
+        const circle = document.createElement("span");
+        circle.className = "color-circle";
+        circle.style.backgroundColor = color.hex;
+
+        const name = document.createElement("span");
+        name.className = "color-name";
+        name.textContent = color.name;
+
+        const check = document.createElement("span");
+        check.className = "check-mark";
+        check.textContent = "✓ تم الاختيار";
+
+        button.appendChild(circle);
+        button.appendChild(name);
+        button.appendChild(check);
+
+        button.addEventListener("click",()=>{
+
+          selections[index].color = color.name;
+
+          renderPieces();
+        });
+
+        colorGrid.appendChild(button);
+      });
+    }
+
+    select.addEventListener("change",()=>{
+
+      selections[index].model = select.value;
+      selections[index].color = "";
+
+      renderPieces();
+    });
+
+    piece.appendChild(head);
+    piece.appendChild(modelLabel);
+    piece.appendChild(select);
+    piece.appendChild(colorLabel);
+    piece.appendChild(colorGrid);
+    piece.appendChild(hint);
+
+    container.appendChild(piece);
+
+    drawColors();
+  });
+}
+
+/* تحديث الأسعار والعروض */
+function updatePrice(){
+
+  const total = calculateTotal(quantity);
+
+  document.getElementById("summaryQty").textContent =
+    quantity + (quantity === 1 ? " قطعة" : " قطع");
+
+  document.getElementById("totalPrice").textContent =
+    total.toLocaleString("en-US") + " جنيه";
+
+  document.getElementById("offer1").classList.toggle(
+    "active",quantity === 1
+  );
+
+  document.getElementById("offer2").classList.toggle(
+    "active",quantity === 2
+  );
+
+  document.getElementById("offer3").classList.toggle(
+    "active",quantity >= 3
+  );
+}
+
+/* تأكيد الطلب وإرساله لواتساب */
+function sendOrder(){
+
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const governorate = document.getElementById("governorate").value.trim();
+  const address = document.getElementById("address").value.trim();
+  const notes = document.getElementById("notes").value.trim();
+
+  if(!name || !phone || !governorate || !address){
+
+    alert("من فضلك كملي بيانات الاسم والموبايل والمحافظة والعنوان.");
+    return;
+  }
+
+  if(!/^[0-9+\s-]{8,15}$/.test(phone)){
+
+    alert("من فضلك راجعي رقم الموبايل.");
+    return;
+  }
+
+  for(let i=0;i<quantity;i++){
+
+    if(!selections[i].model){
+
+      alert("اختاري موديل القطعة رقم " + (i+1));
+      return;
+    }
+
+    if(!selections[i].color){
+
+      alert("اختاري لون القطعة رقم " + (i+1));
+      return;
+    }
+  }
+
+  const total = calculateTotal(quantity);
+
+  let message = "";
+
+  message += "🛍️ *طلب جديد - الفيروز*";
+  message += "\n━━━━━━━━━━━━━━";
+  message += "\n👤 الاسم: " + name;
+  message += "\n📱 الموبايل: " + phone;
+  message += "\n📍 المحافظة: " + governorate;
+  message += "\n🏠 العنوان: " + address;
+
+  message += "\n\n📦 *تفاصيل الطلب*";
+  message += "\nالمقاس: من 80 إلى 110 كيلو";
+  message += "\nعدد القطع: " + quantity;
+
+  selections.forEach((item,index)=>{
+
+    message += "\n\n▪️ القطعة رقم " + (index+1);
+    message += "\nالموديل: " + item.model;
+    message += "\nاللون: " + item.color;
+  });
+
+  message += "\n\n━━━━━━━━━━━━━━";
+  message += "\n💰 إجمالي المنتجات: " + total + " جنيه";
+  message += "\n🚚 الشحن: يتم تحديده حسب المحافظة";
+
+  if(notes){
+    message += "\n\n📝 ملاحظات: " + notes;
+  }
+
+  message += "\n\nبرجاء تأكيد الطلب ❤️";
+
+  const whatsappURL =
+    "https://wa.me/" +
+    WHATSAPP_NUMBER +
+    "?text=" +
+    encodeURIComponent(message);
+
+  window.open(whatsappURL,"_blank");
+}
+
+/* تشغيل الصفحة */
+renderPieces();
+updatePrice();
+
+</script>
+
+</body>
+</html>
