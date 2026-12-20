@@ -481,6 +481,7 @@ button,input,textarea,select{font-family:inherit}
 <section class="intro">
   <h1>دفا وأناقة في قطعة واحدة ❤️</h1>
   <p>ليجن شتوي مبطن ببطانة وبره ناعمة — كل الموديلات بنفس العرض.</p>
+
   <div class="size-badges">
     <span class="size-badge">مقاس 1: من 50 إلى 80 كيلو</span>
     <span class="size-badge">مقاس 2: من 80 إلى 110 كيلو</span>
@@ -491,70 +492,624 @@ button,input,textarea,select{font-family:inherit}
 <p class="section-subtitle">نفس العرض يسري على جميع الموديلات</p>
 
 <section class="products">
+
   <div class="product">
-    <img src="https://drive.google.com/thumbnail?id=1vQugfpgV-d-7J6qBoju1-r9672SMw6FB&sz=w1000" alt="ليجن سادة" loading="eager">
+    <img
+      src="https://drive.google.com/thumbnail?id=1Ky_gseGE4vbmm8EgGgF11yxISBWgS-PL&sz=w1200"
+      alt="ليجن سادة"
+      loading="eager"
+    >
     <h3>سادة</h3>
   </div>
+
   <div class="product">
-    <img src="https://drive.google.com/thumbnail?id=13CCLGNaCyiC_PURr5TVGfWJlgeDn3bVq&sz=w1200" alt="مضلع ديربي مبطن" loading="eager">
+    <img
+      src="https://drive.google.com/thumbnail?id=16W31QnXqdhUX8aKCwgE5nRS08dH8FFpG&sz=w1200"
+      alt="ليجن Nike سادة وبخطين"
+      loading="eager"
+    >
+    <h3>Nike سادة وبخطين</h3>
+  </div>
+
+  <div class="product">
+    <img
+      src="https://drive.google.com/thumbnail?id=18eFNpy63YJzYwjHP5rxR_rp-Ndc7f-ka&sz=w1200"
+      alt="حفر ليزر ورق الشجر"
+      loading="eager"
+    >
+    <h3>حفر ليزر - ورق الشجر</h3>
+  </div>
+
+  <div class="product">
+    <img
+      src="https://drive.google.com/thumbnail?id=13CCLGNaCyiC_PURr5TVGfWJlgeDn3bVq&sz=w1200"
+      alt="مضلع ديربي مبطن"
+      loading="eager"
+    >
     <h3>مضلع ديربي مبطن</h3>
   </div>
-  <div class="product">
-    <img src="https://drive.google.com/thumbnail?id=1YuaJpxpe-ZCscvJ9z_pNKguZKcOCMBsQ&sz=w1000" alt="ليجن مضلع" loading="eager">
-    <h3>مضلع</h3>
-  </div>
-  <div class="product">
-    <img src="https://drive.google.com/thumbnail?id=1QMTpGw7mxF180nJLYxDJDZx4c5vvr5hl&sz=w1000" alt="ليجن حفر ليزر" loading="eager">
-    <h3>حفر ليزر (ورق الشجر)</h3>
-  </div>
+
 </section>
 
 <h2 class="section-title">عروض الأسعار 🔥</h2>
-<p class="section-subtitle">3 قطع أو أكثر بسعر 150 جنيه للقطعة — زوّدي العدد براحتك</p>
+<p class="section-subtitle">
+  3 قطع أو أكثر بسعر 150 جنيه للقطعة — زوّدي العدد براحتك
+</p>
 
 <section class="offers">
+
   <div class="offer" id="offer1" onclick="setQuantity(1)">
     <strong>قطعة واحدة</strong>
-    <span>السعر</span>
+    <span>الإجمالي</span>
     <b>200 جنيه</b>
   </div>
+
   <div class="offer" id="offer2" onclick="setQuantity(2)">
     <strong>قطعتين</strong>
-    <span>السعر</span>
+    <span>الإجمالي</span>
     <b>350 جنيه</b>
   </div>
+
   <div class="offer active" id="offer3" onclick="setQuantity(3)">
     <strong>3 قطع أو أكثر</strong>
     <span>سعر القطعة</span>
     <b>150 جنيه</b>
   </div>
+
 </section>
 
 <section class="card">
+
   <div class="quantity-box">
+
     <div>
       <strong>عدد القطع المطلوبة</strong><br>
       <small>استخدمي + أو - لأي عدد (3، 4، 5، 6، 10، 12...)</small>
     </div>
+
     <div class="quantity-controls">
-      <button type="button" id="btnMinus" onclick="changeQuantity(-1)">−</button>
+      <button type="button" onclick="changeQuantity(-1)">−</button>
       <span class="quantity-number" id="quantity">3</span>
-      <button type="button" id="btnPlus" onclick="changeQuantity(1)">+</button>
+      <button type="button" onclick="changeQuantity(1)">+</button>
     </div>
+
   </div>
+
 </section>
 
 <h2 class="section-title">اختاري موديل ومقاس ولون كل قطعة 🎨</h2>
-<p class="section-subtitle">اضغطي على المربعات لاختيار اللون المطلوب</p>
+<p class="section-subtitle">كل قطعة لها اختيار مستقل</p>
 
 <section class="pieces" id="pieces"></section>
 
 <section class="card">
+
   <h2 class="card-title">بيانات التوصيل 📦</h2>
 
   <div class="customer-field">
     <label for="customerName">الاسم بالكامل</label>
     <input id="customerName" type="text" placeholder="اكتبي الاسم بالكامل">
+  </div>
+
+  <div class="customer-field">
+    <label for="phone">رقم الموبايل</label>
+    <input id="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx">
+  </div>
+
+  <div class="customer-field">
+    <label for="governorate">المحافظة</label>
+    <input id="governorate" type="text" placeholder="اكتبي المحافظة">
+  </div>
+
+  <div class="customer-field">
+    <label for="address">العنوان بالتفصيل</label>
+    <textarea id="address" placeholder="المنطقة والشارع ورقم العقار وأقرب علامة مميزة"></textarea>
+  </div>
+
+  <div class="customer-field">
+    <label for="notes">ملاحظات إضافية (اختياري)</label>
+    <textarea id="notes" placeholder="أي تفاصيل إضافية للطلب"></textarea>
+  </div>
+
+  <div class="total-box">
+
+    <div class="total-row">
+      <span>عدد القطع</span>
+      <strong id="summaryQty">3 قطع</strong>
+    </div>
+
+    <div class="total-row" style="margin-top:8px">
+      <span>سعر القطعة</span>
+      <strong id="unitPrice">150 جنيه</strong>
+    </div>
+
+    <div class="total-row" style="margin-top:8px">
+      <span>إجمالي المنتجات</span>
+      <strong class="total-price" id="totalPrice">450 جنيه</strong>
+    </div>
+
+    <div class="total-note">
+      الأسعار غير شاملة مصاريف الشحن — شحن لجميع المحافظات.
+    </div>
+
+  </div>
+
+  <button type="button" class="submit-btn" onclick="sendOrder()">
+    تأكيد الطلب عبر واتساب
+  </button>
+
+</section>
+
+</main>
+
+<footer class="footer">
+  <strong>مكتب الفيروز</strong>
+  <small>ELFAIROZ FASHION STORE</small>
+  <small>شحن لجميع المحافظات — شكرًا لثقتكم ❤️</small>
+</footer>
+
+<script>
+
+const WHATSAPP_NUMBER = "201080239769";
+
+const SIZES = [
+  "مقاس 1 (50 إلى 80 كيلو)",
+  "مقاس 2 (80 إلى 110 كيلو)"
+];
+
+const MODELS = {
+
+  "سادة": [
+    {name:"أسود",hex:"#171717"},
+    {name:"رصاصي",hex:"#858585"},
+    {name:"بيج",hex:"#d9c3a0"},
+    {name:"أبيض",hex:"#f5f5f5"},
+    {name:"أحمر",hex:"#c62828"},
+    {name:"فوشيا",hex:"#d81b60"},
+    {name:"بنفسجي",hex:"#713c91"},
+    {name:"بني",hex:"#75452e"}
+  ],
+
+  "Nike سادة": [
+    {name:"أسود",hex:"#171717"},
+    {name:"أزرق",hex:"#1e56a0"},
+    {name:"بيج",hex:"#d9c3a0"},
+    {name:"رصاصي",hex:"#858585"},
+    {name:"فوشيا",hex:"#d81b60"},
+    {name:"أحمر",hex:"#c62828"}
+  ],
+
+  "Nike بخطين جانبيين": [
+    {name:"رصاصي فاتح بخطين أبيض",hex:"#b8bec7"},
+    {name:"رمادي غامق بخطين أسود",hex:"#4b525c"}
+  ],
+
+  "حفر ليزر (ورق الشجر)": [
+    {name:"أسود",hex:"#171717"},
+    {name:"كحلي",hex:"#172c50"},
+    {name:"بني",hex:"#75452e"},
+    {name:"رصاصي",hex:"#858585"},
+    {name:"نبيتي",hex:"#781d38"}
+  ],
+
+  "مضلع ديربي مبطن": [
+    {name:"كحلي",hex:"#172c50"},
+    {name:"رصاصي",hex:"#858585"},
+    {name:"أسود",hex:"#171717"},
+    {name:"نبيتي",hex:"#781d38"},
+    {name:"بيج",hex:"#d9c3a0"},
+    {name:"بني",hex:"#75452e"}
+  ]
+
+};
+
+let quantity = 3;
+
+let selections = Array.from(
+  {length:quantity},
+  ()=>({
+    model:"",
+    color:"",
+    size:SIZES[0]
+  })
+);
+
+function calculatePricing(qty){
+
+  if(qty === 1){
+    return {
+      unit:200,
+      total:200
+    };
+  }
+
+  if(qty === 2){
+    return {
+      unit:175,
+      total:350
+    };
+  }
+
+  return {
+    unit:150,
+    total:qty * 150
+  };
+
+}
+
+function syncSelections(){
+
+  while(selections.length < quantity){
+
+    selections.push({
+      model:"",
+      color:"",
+      size:SIZES[0]
+    });
+
+  }
+
+  selections = selections.slice(0,quantity);
+
+}
+
+function changeQuantity(change){
+
+  const next = quantity + change;
+
+  if(next < 1){
+    return;
+  }
+
+  quantity = next;
+
+  syncSelections();
+
+  renderPieces();
+
+  updatePrice();
+
+}
+
+function setQuantity(qty){
+
+  if(!Number.isInteger(qty) || qty < 1){
+    return;
+  }
+
+  quantity = qty;
+
+  syncSelections();
+
+  renderPieces();
+
+  updatePrice();
+
+}
+
+function renderPieces(){
+
+  const container = document.getElementById("pieces");
+
+  container.innerHTML = "";
+
+  document.getElementById("quantity").textContent = quantity;
+
+  selections.forEach((item,index)=>{
+
+    const piece = document.createElement("div");
+
+    piece.className = "piece";
+
+    const head = document.createElement("div");
+
+    head.className = "piece-head";
+
+    const title = document.createElement("div");
+
+    title.className = "piece-title";
+
+    title.textContent = "القطعة رقم " + (index + 1);
+
+    head.appendChild(title);
+
+    const modelLabel = document.createElement("label");
+
+    modelLabel.textContent = "اختاري الموديل";
+
+    const select = document.createElement("select");
+
+    select.className = "model-select";
+
+    const emptyOption = document.createElement("option");
+
+    emptyOption.value = "";
+
+    emptyOption.textContent = "اختاري الموديل";
+
+    select.appendChild(emptyOption);
+
+    Object.keys(MODELS).forEach(model=>{
+
+      const option = document.createElement("option");
+
+      option.value = model;
+
+      option.textContent = model;
+
+      if(item.model === model){
+        option.selected = true;
+      }
+
+      select.appendChild(option);
+
+    });
+
+    const sizeLabel = document.createElement("label");
+
+    sizeLabel.textContent = "اختاري المقاس";
+
+    const sizeSelect = document.createElement("select");
+
+    sizeSelect.className = "size-select";
+
+    SIZES.forEach(size=>{
+
+      const option = document.createElement("option");
+
+      option.value = size;
+
+      option.textContent = size;
+
+      if(item.size === size){
+        option.selected = true;
+      }
+
+      sizeSelect.appendChild(option);
+
+    });
+
+    sizeSelect.addEventListener("change",()=>{
+
+      selections[index].size = sizeSelect.value;
+
+    });
+
+    const colorLabel = document.createElement("label");
+
+    colorLabel.textContent = "اختاري اللون";
+
+    const colorGrid = document.createElement("div");
+
+    colorGrid.className = "color-grid";
+
+    const hint = document.createElement("div");
+
+    hint.className = "color-hint";
+
+    function drawColors(){
+
+      colorGrid.innerHTML = "";
+
+      if(!select.value){
+
+        hint.textContent = "اختاري الموديل أولًا لعرض الألوان المتاحة.";
+
+        return;
+
+      }
+
+      hint.textContent = "اضغطي على مربع اللون المطلوب.";
+
+      MODELS[select.value].forEach(color=>{
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+
+        button.className = "color-option";
+
+        if(item.color === color.name){
+          button.classList.add("selected");
+        }
+
+        const circle = document.createElement("span");
+
+        circle.className = "color-circle";
+
+        circle.style.backgroundColor = color.hex;
+
+        const name = document.createElement("span");
+
+        name.className = "color-name";
+
+        name.textContent = color.name;
+
+        const check = document.createElement("span");
+
+        check.className = "check-mark";
+
+        check.textContent = "✓ تم الاختيار";
+
+        button.appendChild(circle);
+
+        button.appendChild(name);
+
+        button.appendChild(check);
+
+        button.addEventListener("click",()=>{
+
+          selections[index].color = color.name;
+
+          renderPieces();
+
+        });
+
+        colorGrid.appendChild(button);
+
+      });
+
+    }
+
+    select.addEventListener("change",()=>{
+
+      selections[index].model = select.value;
+
+      selections[index].color = "";
+
+      renderPieces();
+
+    });
+
+    piece.appendChild(head);
+
+    piece.appendChild(modelLabel);
+
+    piece.appendChild(select);
+
+    piece.appendChild(sizeLabel);
+
+    piece.appendChild(sizeSelect);
+
+    piece.appendChild(colorLabel);
+
+    piece.appendChild(colorGrid);
+
+    piece.appendChild(hint);
+
+    container.appendChild(piece);
+
+    drawColors();
+
+  });
+
+}
+
+function updatePrice(){
+
+  const pricing = calculatePricing(quantity);
+
+  document.getElementById("summaryQty").textContent =
+    quantity + (quantity === 1 ? " قطعة" : " قطع");
+
+  document.getElementById("unitPrice").textContent =
+    pricing.unit + " جنيه";
+
+  document.getElementById("totalPrice").textContent =
+    pricing.total.toLocaleString("en-US") + " جنيه";
+
+  document.getElementById("offer1").classList.toggle(
+    "active",
+    quantity === 1
+  );
+
+  document.getElementById("offer2").classList.toggle(
+    "active",
+    quantity === 2
+  );
+
+  document.getElementById("offer3").classList.toggle(
+    "active",
+    quantity >= 3
+  );
+
+}
+
+function sendOrder(){
+
+  const name = document.getElementById("customerName").value.trim();
+
+  const phone = document.getElementById("phone").value.trim();
+
+  const governorate = document.getElementById("governorate").value.trim();
+
+  const address = document.getElementById("address").value.trim();
+
+  const notes = document.getElementById("notes").value.trim();
+
+  if(!name || !phone || !governorate || !address){
+
+    alert("من فضلك كملي بيانات الاسم والموبايل والمحافظة والعنوان.");
+
+    return;
+
+  }
+
+  if(!/^[0-9+\s-]{8,15}$/.test(phone)){
+
+    alert("من فضلك راجعي رقم الموبايل.");
+
+    return;
+
+  }
+
+  for(let i=0;i<quantity;i++){
+
+    if(!selections[i].model){
+
+      alert("اختاري موديل القطعة رقم " + (i+1));
+
+      return;
+
+    }
+
+    if(!selections[i].color){
+
+      alert("اختاري لون القطعة رقم " + (i+1));
+
+      return;
+
+    }
+
+    if(!selections[i].size){
+
+      alert("اختاري مقاس القطعة رقم " + (i+1));
+
+      return;
+
+    }
+
+  }
+
+  const pricing = calculatePricing(quantity);
+
+  let message = "🛍️ *طلب جديد - مكتب الفيروز*";
+
+  message += "\n━━━━━━━━━━━━━━";
+
+  message += "\n👤 الاسم: " + name;
+
+  message += "\n📱 الموبايل: " + phone;
+
+  message += "\n📍 المحافظة: " + governorate;
+
+  message += "\n🏠 العنوان: " + address;
+
+  message += "\n\n📦 *تفاصيل الطلب*";
+
+  message += "\nعدد القطع: " + quantity;
+
+  selections.forEach((item,index)=>{
+
+    message += "\n\n▪️ القطعة رقم " + (index+1);
+
+    message += "\nالموديل: " + item.model;
+
+    message += "\nالمقاس: " + item.size;
+
+    message += "\nاللون: " + item.color;
+
+  });
+
+  message += "\n\n━━━━━━━━━━━━━━";
+
+  message += "\n💰 إجمالي المنتجات: " + pricing.total + " جنيه";
+
+  message += "\n🚚 الشحن: غير شامل — يتم تحديده حسب المحافظة";
+
+  if(notes){
+
+    messagceholder="اكتبي الاسم بالكامل">
   </div>
 
   <div class="customer-field">
