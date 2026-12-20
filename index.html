@@ -714,6 +714,8 @@ document.querySelectorAll(".offer").forEach(button=>{
 
 });
 
+/* إرسال الطلب على واتساب */
+
 document.getElementById("sendOrder").addEventListener("click",function(){
 
   const name=document.getElementById("customerName").value.trim();
@@ -728,7 +730,7 @@ document.getElementById("sendOrder").addEventListener("click",function(){
 
   if(!name || !phone || !governorate || !address){
 
-    alert("من فضلك استكملي الاسم ورقم الهاتف والمحافظة والعنوان.");
+    alert("من فضلك استكملي بيانات التوصيل.");
 
     return;
 
@@ -738,7 +740,7 @@ document.getElementById("sendOrder").addEventListener("click",function(){
 
     if(!selections[i].color || !selections[i].size){
 
-      alert("من فضلك اختاري اللون والمقاس للقطعة رقم "+(i+1));
+      alert("اختاري اللون والمقاس للقطعة رقم "+(i+1));
 
       return;
 
@@ -746,43 +748,45 @@ document.getElementById("sendOrder").addEventListener("click",function(){
 
   }
 
-  let message="طلب جديد من متجر الفيروز ELFAIROZ\n";
+  let message =
+`🛍️ *طلب جديد – ELFAIROZ*
 
-  message+="--------------------------\n";
+👤 الاسم: ${name}
+📞 الهاتف: ${phone}
+📍 المحافظة: ${governorate}
+🏠 العنوان: ${address}
 
-  message+="الاسم: "+name+"\n";
+━━━━━━━━━━━━━━
 
-  message+="الهاتف: "+phone+"\n";
+👖 *تفاصيل الطلب:*
 
-  message+="المحافظة: "+governorate+"\n";
-
-  message+="العنوان: "+address+"\n";
-
-  message+="--------------------------\n";
+`;
 
   selections.forEach((item,index)=>{
 
-    message+="القطعة رقم "+(index+1)+"\n";
+    const size = item.size.includes("مقاس 1") ? "مقاس 1" : "مقاس 2";
 
-    message+="الموديل: "+MODELS[item.model].name+"\n";
+    message += `القطعة ${index+1}:
+${MODELS[item.model].name} - ${item.color} - ${size}
 
-    message+="اللون: "+item.color+"\n";
-
-    message+="المقاس: "+item.size+"\n";
-
-    message+="--------------------------\n";
+`;
 
   });
 
-  message+="العدد: "+quantity+" قطعة\n";
+  message += `━━━━━━━━━━━━━━
 
-  message+="الإجمالي: "+getTotal()+" جنيه\n";
+📦 العدد: ${quantity} قطع
+💰 الإجمالي: ${getTotal()} جنيه`;
 
   if(notes){
 
-    message+="ملاحظات: "+notes+"\n";
+    message += `\n📝 ملاحظات: ${notes}`;
 
   }
+
+  message += `
+
+📌 برجاء إرسال مصاريف الشحن وتأكيد الأوردر.`;
 
   const url="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(message);
 
